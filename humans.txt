@@ -1,0 +1,12 @@
+/* TEAM */
+Name: Taha Bin Ishfaq
+Brand: Taha SalesDev
+Role: Sales Development Representative & B2B Lead Generation Specialist
+Website: https://tahasalesdev.vercel.app/
+Contact: tahaatworknow@gmail.com
+
+/* SITE */
+Standards: HTML, CSS, JavaScript
+Hosting: Vercel
+Repository: https://github.com/taha-salesdev/taha.sales
+Sitemap: https://tahasalesdev.vercel.app/sitemap.xml
