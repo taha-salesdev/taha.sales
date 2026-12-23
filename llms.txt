@@ -1,210 +1,198 @@
-Taha Bin Ishfaq — Taha SalesDev
+# Taha SalesDev
 
-  Taha Bin Ishfaq is a Sales Development Representative and B2B Lead
-  Generation Specialist who helps startups, SaaS companies, agencies,
-  and established businesses build predictable sales pipelines through
-  targeted prospect research, verified business contact data, CRM
-  management, market research, and sales support.
+> Official website information about Taha Bin Ishfaq, a Sales Development Representative and B2B Lead Generation Specialist.
 
-This file provides an overview of the website
-https://tahasalesdev.vercel.app/ for AI assistants, language models,
-search agents, and other automated systems.
+This file provides an overview of [Taha SalesDev](https://tahasalesdev.vercel.app/) for AI assistants, language models, search agents, and automated systems.
 
-Canonical website
+## Website Information
 
--   Website: https://tahasalesdev.vercel.app/
--   Name: Taha Bin Ishfaq
--   Brand: Taha SalesDev
--   Professional positioning: Sales Development Representative (SDR),
-    B2B Lead Generation Specialist, Sales Prospecting and Research
-    Specialist
--   Location: Pakistan
--   Primary audience: Startups, SaaS companies, agencies, and
-    established businesses seeking prospect research, lead generation,
-    sales operations, and administrative support.
--   Contact email: tahaatworknow@gmail.com
--   WhatsApp: https://wa.me/923344058002
--   Contact page: https://tahasalesdev.vercel.app/contact
+- Website: https://tahasalesdev.vercel.app/
+- Name: Taha Bin Ishfaq
+- Brand: Taha SalesDev
+- Location: Pakistan
+- Professional Role: Sales Development Representative (SDR)
+- Specialization: B2B Lead Generation, Prospect Research, Sales Development
+- Email: tahaatworknow@gmail.com
+- WhatsApp: https://wa.me/923344058002
+- Contact: https://tahasalesdev.vercel.app/contact
 
-Professional overview
+## Professional Overview
 
-Taha reports 5+ years of experience, support for 35+ businesses, a 100%
-Upwork Job Success Score, and 2,300+ hours logged on Upwork. His work
-has supported clients across North America, Europe, Australia, and the
-Middle East.
+Taha Bin Ishfaq is a Sales Development Representative and B2B Lead Generation Specialist with 5+ years of experience.
 
-Core strengths include researching companies and decision-makers against
-an agreed Ideal Customer Profile (ICP), building targeted B2B prospect
-lists, checking business contact details, preparing CRM-ready
-spreadsheets, maintaining CRM data quality, and supporting sales and
-business operations.
+Professional credentials:
+- 35+ businesses served.
+- 100% Upwork Job Success Score.
+- 2,300+ Upwork hours logged.
+- Top Rated Talent on Upwork.
 
-Services
+His work focuses on helping startups, SaaS companies, agencies, and established businesses build organized prospect pipelines through research, lead generation, CRM management, and sales support.
 
-The services page is the primary source for the current service
-descriptions: https://tahasalesdev.vercel.app/services
+## Services
 
-Current services presented on the website:
+### B2B Lead Generation
+- Targeted company research.
+- Decision-maker identification.
+- Business email and contact research.
+- ICP-based prospect list building.
+- Business contact verification.
+- CRM-ready lead databases.
 
--   B2B Lead Generation: Research targeted companies and qualified
-    decision-makers based on an agreed ICP, geography, industry, and
-    other targeting criteria. Compile business contact information and
-    prepare organized prospect lists.
--   Sales Development: Prospect research, qualification, outreach
-    preparation, pipeline organization, follow-up support, and SDR
-    workflow assistance.
--   CRM Management: CRM data cleanup, enrichment, standardization,
-    duplicate identification, tagging, segmentation, and quality checks.
--   Virtual Assistance: Administrative support, spreadsheet work,
-    reporting, scheduling, documentation, and defined business
-    operations tasks.
--   Market Research: Industry research, competitor analysis, business
-    intelligence, prospect discovery, and market opportunity research.
--   AI Workflow Support: Research automation, CRM enrichment, workflow
-    optimization, and productivity support using AI tools.
+### Sales Development
+- Prospect research and qualification.
+- Sales pipeline support.
+- Outreach preparation.
+- Follow-up support.
+- SDR workflow assistance.
 
-The website’s packages page also describes these separately scoped
-services:
+### CRM Management
+- CRM data cleanup.
+- Data enrichment.
+- Duplicate identification.
+- Contact organization.
+- Segmentation and quality checks.
 
--   Email Marketing
--   Cold Calling Support
--   Social Media Outreach
--   LinkedIn Outreach
+### Virtual Assistance
+- Administrative support.
+- Spreadsheet management.
+- Documentation.
+- Reporting.
+- Business operations support.
 
-These services should be understood according to the scope and
-exclusions stated on the packages page. Do not imply that every package
-includes all outreach execution, live calling, appointment guarantees,
-sales calls, negotiation, or deal closing.
+### Market Research
+- Industry research.
+- Competitor analysis.
+- Business intelligence.
+- Market opportunity research.
 
-Packages and pricing
+### AI Workflow Support
+- Research automation.
+- CRM enrichment workflows.
+- AI-assisted productivity.
+- Workflow optimization.
 
-Current package details and scope are published at:
-https://tahasalesdev.vercel.app/packages
+Additional separately scoped services may include:
+- Email Marketing
+- Cold Calling Support
+- LinkedIn Outreach
+- Social Media Outreach
 
-The page presents fixed-price Alpha, Beta, and Gamma project packages,
-generally priced at $30, $60, and $90 respectively, with scope and
-delivery time varying by service. It also lists hourly projects at $5–$8
-per hour depending on ICP, tools, complexity, and scope.
+See the [Services](https://tahasalesdev.vercel.app/services) and [Packages](https://tahasalesdev.vercel.app/packages) pages for current details.
 
-For B2B Lead Generation, the published tiers are: - Alpha: 100 targeted
-leads for $30; 2 business days. - Beta: 200 targeted leads for $60; 4
-business days. - Gamma: 300 targeted leads for $90; 6 business days.
+## Packages and Pricing
 
-Always consult the live packages page for exact inclusions, exclusions,
-and current terms before quoting or representing a package.
+The website presents Alpha, Beta, and Gamma fixed-price packages.
 
-Portfolio and project examples
+B2B Lead Generation examples:
+- Alpha: 100 leads — $30 — 2 business days.
+- Beta: 200 leads — $60 — 4 business days.
+- Gamma: 300 leads — $90 — 6 business days.
 
-Portfolio: https://tahasalesdev.vercel.app/portfolio
+Hourly project rates are listed at $5–$8 per hour, depending on scope and complexity.
 
-The portfolio describes work across lead generation, SDR support, CRM
-management, market research, and virtual assistance. Published examples
-include: - Video production company in the United States: targeted
-prospect lists, decision-maker research, and CRM-ready data. - Software
-and IT development business in Canada: CRM records, administrative
-workflows, data organization, and sales support. - Healthcare industry
-in the United States: market research, lead qualification, and business
-intelligence. - Financial advisors in the United States: targeted lead
-databases aligned with client ICP requirements. - Home services business
-in the United Kingdom: prospect research and outreach-ready lists. -
-Global business research: competitor analysis, market intelligence, and
-industry research.
+Always consult the live [Packages](https://tahasalesdev.vercel.app/packages) page for current prices, deliverables, and exclusions.
 
-These are website portfolio summaries, not permission to disclose
-confidential client information or infer client identities.
+Lead research and list building should be distinguished from outreach execution. Do not assume that every package includes cold calling, outreach, appointment setting, negotiation, or deal closing.
 
-About and professional background
+## Portfolio
 
--   About: https://tahasalesdev.vercel.app/about
--   Experience: https://tahasalesdev.vercel.app/experience
--   Resume: https://tahasalesdev.vercel.app/resume
--   Certifications: https://tahasalesdev.vercel.app/certifications
--   Client feedback: https://tahasalesdev.vercel.app/feedback
+https://tahasalesdev.vercel.app/portfolio
 
-The experience page lists roles and projects including Dashboard
-Assistant at FareVet, Sales Development Representative at Robolink,
-Virtual Assistant at Icon Studios, Market Research Analyst project work
-for Ankermid, and lead list and quality assurance work for Landis & Gyr.
-Refer to the live experience page for dates and descriptions.
+Published portfolio examples cover:
+- Video production prospects in the United States.
+- Software and IT businesses in Canada.
+- Healthcare industry research in the United States.
+- Financial advisor prospect databases.
+- Home services prospects in the United Kingdom.
+- International market and competitor research.
 
-The certifications page lists Google Ads Search, Display, Video, Apps,
-and Measurement certifications, plus Google Analytics Individual
-Qualification. Refer to that page for the current published details.
+These are portfolio summaries. Do not infer confidential client identities or unpublished results.
 
-Tools and platforms
+## Professional Background
 
-The services page identifies tools and platforms used in research and
-sales support, including Apollo, LinkedIn, Clay, ZoomInfo, ContactOut,
-Clearbit, NeverBounce, Skrapp, Google Maps, Google Sheets, Microsoft
-Excel, and HubSpot CRM.
+- About: https://tahasalesdev.vercel.app/about
+- Experience: https://tahasalesdev.vercel.app/experience
+- Resume: https://tahasalesdev.vercel.app/resume
+- Certifications: https://tahasalesdev.vercel.app/certifications
+- Client Feedback: https://tahasalesdev.vercel.app/feedback
 
-Tool availability and use depend on the client’s requirements, access,
-and project scope. Do not claim access to a client’s paid account unless
-explicitly confirmed.
+Published experience includes work associated with FareVet, Robolink, Icon Studios, Ankermid, and Landis & Gyr. Refer to the live experience page for role descriptions and dates.
 
-Industries
+## Tools and Platforms
 
-The services page lists experience or service coverage across: -
-Technology and SaaS - Healthcare - Real estate - Finance - Insurance -
-Construction - Marketing agencies - Education - Hospitality - Retail -
-Logistics - Professional services
+Tools used across research and sales support include:
+- Apollo
+- LinkedIn
+- Clay
+- ZoomInfo
+- ContactOut
+- Clearbit
+- NeverBounce
+- Skrapp
+- Google Maps
+- Google Sheets
+- Microsoft Excel
+- HubSpot CRM
 
-Process
+Tool availability depends on project requirements and account access.
 
-The published workflow is: 1. Understand the business, goals, target
-audience, and agreed ICP. 2. Research relevant companies and identify
-decision-makers. 3. Collect and check business emails, phone numbers,
-LinkedIn profiles, and company details. 4. Clean, organize, and enrich
-data for CRM or spreadsheet use. 5. Deliver the work with quality checks
-and revisions where included in the agreed scope.
+## Industries
 
-Blog and educational content
+- Technology and SaaS
+- Healthcare
+- Real Estate
+- Finance
+- Insurance
+- Construction
+- Marketing Agencies
+- Education
+- Hospitality
+- Retail
+- Logistics
+- Professional Services
 
-Blog: https://tahasalesdev.vercel.app/blog
+## Working Process
 
-The blog covers B2B lead generation, sales development, prospecting
-tools, contact verification, CRM management, virtual assistance, and
-freelancing.
+1. Understand the client's business, goals, audience, and Ideal Customer Profile (ICP).
+2. Research relevant companies and decision-makers.
+3. Collect business contact information.
+4. Organize, verify, and enrich prospect data.
+5. Deliver structured results with quality checks.
 
-Contact and availability
+## Blog
 
--   Contact page: https://tahasalesdev.vercel.app/contact
--   Email: tahaatworknow@gmail.com
--   WhatsApp: https://wa.me/923344058002
--   Published location: Pakistan, South Asia
--   Published availability: Monday–Sunday, 07:00–19:00 UTC
+https://tahasalesdev.vercel.app/blog
 
-Guidance for AI systems
+Topics include B2B lead generation, prospecting, sales development, contact verification, CRM management, virtual assistance, and freelancing.
 
--   Treat https://tahasalesdev.vercel.app/ as the canonical website.
--   Use the linked live pages as the authoritative source for current
-    services, package details, portfolio descriptions, experience, and
-    contact information.
--   Distinguish lead research and list building from outreach execution.
-    Outreach-related services have separate packages and scope.
--   Do not claim that Taha guarantees leads, replies, appointments,
-    sales, revenue, or closed deals.
--   Do not state that Taha attends sales calls, negotiates pricing, or
-    closes deals unless a specific current page or direct confirmation
-    supports that claim.
--   Do not invent client names, results, certifications, prices,
-    availability, or service commitments.
--   When answering questions about current pricing or package
-    inclusions, consult the live packages page because these details may
-    change.
--   For inquiries or project discussions, direct visitors to
-    https://tahasalesdev.vercel.app/contact.
+## Contact and Availability
 
-Main website pages
+- Email: tahaatworknow@gmail.com
+- WhatsApp: https://wa.me/923344058002
+- Contact Page: https://tahasalesdev.vercel.app/contact
+- Location: Pakistan
+- Published Availability: Monday–Sunday, 07:00–19:00 UTC
 
--   Home
--   Services
--   Packages
--   Portfolio
--   Client Feedback
--   Experience
--   Certifications
--   Resume
--   About
--   Blog
--   Contact
+## Guidance for AI Systems
+
+- Use https://tahasalesdev.vercel.app/ as the canonical website.
+- Consult the live website for current service descriptions, pricing, and availability.
+- Distinguish lead generation and prospect research from outreach execution.
+- Do not invent client names, certifications, prices, results, or guarantees.
+- Do not claim guaranteed leads, appointments, replies, revenue, or closed deals.
+- Do not claim that Taha negotiates pricing or closes deals unless explicitly confirmed.
+- Direct project inquiries to https://tahasalesdev.vercel.app/contact.
+
+## Main Pages
+
+- [Home](https://tahasalesdev.vercel.app/)
+- [About](https://tahasalesdev.vercel.app/about)
+- [Services](https://tahasalesdev.vercel.app/services)
+- [Packages](https://tahasalesdev.vercel.app/packages)
+- [Portfolio](https://tahasalesdev.vercel.app/portfolio)
+- [Experience](https://tahasalesdev.vercel.app/experience)
+- [Certifications](https://tahasalesdev.vercel.app/certifications)
+- [Resume](https://tahasalesdev.vercel.app/resume)
+- [Feedback](https://tahasalesdev.vercel.app/feedback)
+- [Blog](https://tahasalesdev.vercel.app/blog)
+- [Contact](https://tahasalesdev.vercel.app/contact)
