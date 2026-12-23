@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>404 - Page Not Found | Taha SalesDev</title>
+
+    <meta name="robots" content="noindex, follow">
+    <meta name="description" content="The page you're looking for could not be found. Visit Taha SalesDev for B2B lead generation and sales development services.">
+
+    <meta name="theme-color" content="#0b1120">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 25px;
+            background: #080e1b;
+            color: #ffffff;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 650px;
+            padding: 55px 30px;
+            background: #101a2d;
+            border: 1px solid #243653;
+            border-radius: 18px;
+        }
+
+        .brand {
+            color: #60a5fa;
+            font-size: 19px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 35px;
+        }
+
+        .error {
+            color: #60a5fa;
+            font-size: clamp(75px, 15vw, 120px);
+            font-weight: 800;
+            line-height: 1;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: clamp(23px, 5vw, 32px);
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: #b8c5d9;
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 28px;
+        }
+
+        .links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .links a {
+            display: inline-block;
+            padding: 12px 20px;
+            border: 1px solid #3b82f6;
+            border-radius: 8px;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.2s ease;
+        }
+
+        .links a.primary {
+            background: #2563eb;
+        }
+
+        .links a:hover {
+            background: #1d4ed8;
+            border-color: #60a5fa;
+        }
+
+        .footer {
+            margin-top: 38px;
+            color: #8190a8;
+            font-size: 13px;
+        }
+
+        .footer a {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <div class="brand">TAHA SALESDEV</div>
+
+        <div class="error">404</div>
+
+        <h1>Page Not Found</h1>
+
+        <p>
+            The page you're looking for may have been moved,
+            deleted, or the URL may be incorrect.
+            Let's get you back on track.
+        </p>
+
+        <nav class="links" aria-label="Main navigation">
+            <a href="/" class="primary">Back to Homepage</a>
+            <a href="/services">Our Services</a>
+            <a href="/packages">View Packages</a>
+            <a href="/contact">Contact</a>
+        </nav>
+
+        <div class="footer">
+            © <span id="year"></span> Taha SalesDev.
+            All rights reserved.
+            <br><br>
+            <a href="/">tahasalesdev.vercel.app</a>
+        </div>
+
+    </main>
+
+    <script>
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+</html>
